@@ -1,0 +1,3 @@
+Welcome to the projeto-prison-tech-lustprision wiki!
+Cumprimentos do Gestor de Projeto....
+Os nossos developers decidiram usar Oracle para a base de dados.
